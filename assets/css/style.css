@@ -340,6 +340,8 @@ i.bx {
 img {
   max-width: 100%;
   height: auto;
+  height:318px;
+  width:1570px;
 }
 
 a {
@@ -512,11 +514,11 @@ p {
 }
 
 .mb-120 {
-  margin-bottom: 120px;
+  margin-bottom: 0px;
 }
 @media (min-width: 992px) and (max-width: 1199px) {
   .mb-120 {
-    margin-bottom: 100px;
+    margin-bottom: 0px;
   }
 }
 @media (max-width: 991px) {
@@ -1855,7 +1857,7 @@ body.tt-magic-cursor #magic-cursor {
   display: none;
 }
 .section-title.four h2 {
-  color: #ef7b00;
+  color: black;
   font-weight: 600;
 }
 @media (max-width: 576px) {
@@ -32754,6 +32756,7 @@ header.style-4 .mobile-logo-area .menu-close-btn:hover i {
 ========================================*/
 .contact-page-address-section h6 {
   margin-bottom: 60px;
+
 }
 @media (max-width: 1199px) {
   .contact-page-address-section h6 {
@@ -32770,6 +32773,7 @@ header.style-4 .mobile-logo-area .menu-close-btn:hover i {
   font-family: var(--font-manrope);
   font-weight: 500;
   font-size: 17px;
+  margin-left: 456px;
   line-height: 1;
   text-transform: uppercase;
   position: relative;
@@ -36567,7 +36571,7 @@ header.style-4 .mobile-logo-area .menu-close-btn:hover i {
   margin-top: 20px;
 }
 .home5-service-section {
-  margin-top: 80px;
+    margin-top: 30px;
 }
 .footer-menu-wrap {
   /* background: linear-gradient(rgb(10 10 10 / 86%), rgb(62 67 71 / 11%)), url(../img/home6-banner-bg.png) no-repeat center center / cover; */
@@ -36620,4 +36624,7 @@ header.style-4 .mobile-logo-area .menu-close-btn:hover i {
 }
 .process-content ul {
   text-align: left;
+}
+.section-title  {
+  margin-top: 0;
 }
